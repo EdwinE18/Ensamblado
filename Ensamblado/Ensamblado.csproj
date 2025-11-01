@@ -171,12 +171,6 @@
     <Compile Include="Bolzano.Designer.cs">
       <DependentUpon>Bolzano.cs</DependentUpon>
     </Compile>
-    <Compile Include="Cofactores.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Cofactores.Designer.cs">
-      <DependentUpon>Cofactores.cs</DependentUpon>
-    </Compile>
     <Compile Include="Cramer.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -194,6 +188,12 @@
     </Compile>
     <Compile Include="Form2.Designer.cs">
       <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
     </Compile>
     <Compile Include="Gauss.cs">
       <SubType>Form</SubType>
@@ -265,9 +265,6 @@
     <EmbeddedResource Include="Bolzano.resx">
       <DependentUpon>Bolzano.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Cofactores.resx">
-      <DependentUpon>Cofactores.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Cramer.resx">
       <DependentUpon>Cramer.cs</DependentUpon>
     </EmbeddedResource>
@@ -276,6 +273,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form2.resx">
       <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Gauss.resx">
       <DependentUpon>Gauss.cs</DependentUpon>

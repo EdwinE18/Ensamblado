@@ -41,7 +41,7 @@ namespace Ensamblado
 
         private void btnCofactores_Click(object sender, EventArgs e)
         {
-            Cofactores ventana = new Cofactores();
+            Form3 ventana = new Form3();
             ventana.Visible=true;
             this.Close();
         }

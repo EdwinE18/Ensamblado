@@ -1,6 +1,6 @@
 ﻿namespace Ensamblado
 {
-    partial class Cofactores
+    partial class Form3
     {
         /// <summary>
         /// Required designer variable.
@@ -71,7 +71,7 @@
             this.lblTitulo = new System.Windows.Forms.Label();
             this.rd3x3 = new System.Windows.Forms.RadioButton();
             this.rd2x2 = new System.Windows.Forms.RadioButton();
-            this.Menu = new System.Windows.Forms.Button();
+            this.btnMenu = new System.Windows.Forms.Button();
             this.GB3x3.SuspendLayout();
             this.tbM3x3.SuspendLayout();
             this.GP2x2.SuspendLayout();
@@ -81,7 +81,7 @@
             // txtResultados
             // 
             this.txtResultados.Font = new System.Drawing.Font("Microsoft YaHei UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtResultados.Location = new System.Drawing.Point(738, 402);
+            this.txtResultados.Location = new System.Drawing.Point(707, 417);
             this.txtResultados.Margin = new System.Windows.Forms.Padding(4);
             this.txtResultados.Name = "txtResultados";
             this.txtResultados.Size = new System.Drawing.Size(124, 86);
@@ -93,7 +93,7 @@
             this.GB3x3.Controls.Add(this.tbM3x3);
             this.GB3x3.Font = new System.Drawing.Font("Microsoft YaHei", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GB3x3.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.GB3x3.Location = new System.Drawing.Point(100, 172);
+            this.GB3x3.Location = new System.Drawing.Point(69, 187);
             this.GB3x3.Margin = new System.Windows.Forms.Padding(4);
             this.GB3x3.Name = "GB3x3";
             this.GB3x3.Padding = new System.Windows.Forms.Padding(4);
@@ -111,7 +111,7 @@
             this.tbM3x3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 51.68539F));
             this.tbM3x3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 48.31461F));
             this.tbM3x3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 110F));
-            this.tbM3x3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 113F));
+            this.tbM3x3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 115F));
             this.tbM3x3.Controls.Add(this.lblA1, 0, 1);
             this.tbM3x3.Controls.Add(this.txtA11_3x3, 1, 1);
             this.tbM3x3.Controls.Add(this.txtb3, 4, 3);
@@ -162,7 +162,7 @@
             // 
             this.txtA11_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA11_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA11_3x3.Location = new System.Drawing.Point(79, 63);
+            this.txtA11_3x3.Location = new System.Drawing.Point(78, 63);
             this.txtA11_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtA11_3x3.Name = "txtA11_3x3";
             this.txtA11_3x3.Size = new System.Drawing.Size(80, 38);
@@ -173,7 +173,7 @@
             // 
             this.txtb3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtb3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtb3.Location = new System.Drawing.Point(406, 198);
+            this.txtb3.Location = new System.Drawing.Point(405, 198);
             this.txtb3.Margin = new System.Windows.Forms.Padding(4);
             this.txtb3.Name = "txtb3";
             this.txtb3.Size = new System.Drawing.Size(80, 38);
@@ -184,7 +184,7 @@
             // 
             this.txtA12_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA12_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA12_3x3.Location = new System.Drawing.Point(186, 63);
+            this.txtA12_3x3.Location = new System.Drawing.Point(184, 63);
             this.txtA12_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtA12_3x3.Name = "txtA12_3x3";
             this.txtA12_3x3.Size = new System.Drawing.Size(80, 38);
@@ -195,7 +195,7 @@
             // 
             this.txtA33.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA33.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA33.Location = new System.Drawing.Point(293, 198);
+            this.txtA33.Location = new System.Drawing.Point(291, 198);
             this.txtA33.Margin = new System.Windows.Forms.Padding(4);
             this.txtA33.Name = "txtA33";
             this.txtA33.Size = new System.Drawing.Size(80, 38);
@@ -206,7 +206,7 @@
             // 
             this.txtb2_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtb2_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtb2_3x3.Location = new System.Drawing.Point(406, 131);
+            this.txtb2_3x3.Location = new System.Drawing.Point(405, 131);
             this.txtb2_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtb2_3x3.Name = "txtb2_3x3";
             this.txtb2_3x3.Size = new System.Drawing.Size(80, 38);
@@ -217,7 +217,7 @@
             // 
             this.txtA32.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA32.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA32.Location = new System.Drawing.Point(186, 198);
+            this.txtA32.Location = new System.Drawing.Point(184, 198);
             this.txtA32.Margin = new System.Windows.Forms.Padding(4);
             this.txtA32.Name = "txtA32";
             this.txtA32.Size = new System.Drawing.Size(80, 38);
@@ -228,7 +228,7 @@
             // 
             this.txtA13.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA13.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA13.Location = new System.Drawing.Point(293, 63);
+            this.txtA13.Location = new System.Drawing.Point(291, 63);
             this.txtA13.Margin = new System.Windows.Forms.Padding(4);
             this.txtA13.Name = "txtA13";
             this.txtA13.Size = new System.Drawing.Size(80, 38);
@@ -239,7 +239,7 @@
             // 
             this.txtA31.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA31.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA31.Location = new System.Drawing.Point(79, 198);
+            this.txtA31.Location = new System.Drawing.Point(78, 198);
             this.txtA31.Margin = new System.Windows.Forms.Padding(4);
             this.txtA31.Name = "txtA31";
             this.txtA31.Size = new System.Drawing.Size(80, 38);
@@ -250,7 +250,7 @@
             // 
             this.txtb1_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtb1_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtb1_3x3.Location = new System.Drawing.Point(406, 63);
+            this.txtb1_3x3.Location = new System.Drawing.Point(405, 63);
             this.txtb1_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtb1_3x3.Name = "txtb1_3x3";
             this.txtb1_3x3.Size = new System.Drawing.Size(80, 38);
@@ -261,7 +261,7 @@
             // 
             this.txtA21_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA21_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA21_3x3.Location = new System.Drawing.Point(79, 131);
+            this.txtA21_3x3.Location = new System.Drawing.Point(78, 131);
             this.txtA21_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtA21_3x3.Name = "txtA21_3x3";
             this.txtA21_3x3.Size = new System.Drawing.Size(80, 38);
@@ -272,7 +272,7 @@
             // 
             this.txtA22_3x3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA22_3x3.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA22_3x3.Location = new System.Drawing.Point(186, 131);
+            this.txtA22_3x3.Location = new System.Drawing.Point(184, 131);
             this.txtA22_3x3.Margin = new System.Windows.Forms.Padding(4);
             this.txtA22_3x3.Name = "txtA22_3x3";
             this.txtA22_3x3.Size = new System.Drawing.Size(80, 38);
@@ -283,7 +283,7 @@
             // 
             this.txtA23.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA23.Font = new System.Drawing.Font("Microsoft YaHei", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA23.Location = new System.Drawing.Point(293, 131);
+            this.txtA23.Location = new System.Drawing.Point(291, 131);
             this.txtA23.Margin = new System.Windows.Forms.Padding(4);
             this.txtA23.Name = "txtA23";
             this.txtA23.Size = new System.Drawing.Size(80, 38);
@@ -294,7 +294,7 @@
             // 
             this.lblx1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblx1.AutoSize = true;
-            this.lblx1.Location = new System.Drawing.Point(101, 11);
+            this.lblx1.Location = new System.Drawing.Point(100, 11);
             this.lblx1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblx1.Name = "lblx1";
             this.lblx1.Size = new System.Drawing.Size(36, 25);
@@ -305,7 +305,7 @@
             // 
             this.lblx2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblx2.AutoSize = true;
-            this.lblx2.Location = new System.Drawing.Point(208, 11);
+            this.lblx2.Location = new System.Drawing.Point(206, 11);
             this.lblx2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblx2.Name = "lblx2";
             this.lblx2.Size = new System.Drawing.Size(36, 25);
@@ -316,7 +316,7 @@
             // 
             this.lblx3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblx3.AutoSize = true;
-            this.lblx3.Location = new System.Drawing.Point(315, 11);
+            this.lblx3.Location = new System.Drawing.Point(313, 11);
             this.lblx3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblx3.Name = "lblx3";
             this.lblx3.Size = new System.Drawing.Size(36, 25);
@@ -327,7 +327,7 @@
             // 
             this.lblb.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblb.AutoSize = true;
-            this.lblb.Location = new System.Drawing.Point(434, 11);
+            this.lblb.Location = new System.Drawing.Point(433, 11);
             this.lblb.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblb.Name = "lblb";
             this.lblb.Size = new System.Drawing.Size(24, 25);
@@ -371,47 +371,44 @@
             // 
             this.btnCeros.Font = new System.Drawing.Font("Microsoft Tai Le", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCeros.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnCeros.Location = new System.Drawing.Point(440, 537);
+            this.btnCeros.Location = new System.Drawing.Point(409, 552);
             this.btnCeros.Margin = new System.Windows.Forms.Padding(4);
             this.btnCeros.Name = "btnCeros";
             this.btnCeros.Size = new System.Drawing.Size(250, 42);
             this.btnCeros.TabIndex = 16;
             this.btnCeros.Text = "Rellenar con ceros";
             this.btnCeros.UseVisualStyleBackColor = true;
-            this.btnCeros.Click += new System.EventHandler(this.btnCeros_Click);
             // 
             // btnBorrar
             // 
             this.btnBorrar.Font = new System.Drawing.Font("Microsoft Tai Le", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBorrar.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnBorrar.Location = new System.Drawing.Point(283, 537);
+            this.btnBorrar.Location = new System.Drawing.Point(252, 552);
             this.btnBorrar.Margin = new System.Windows.Forms.Padding(4);
             this.btnBorrar.Name = "btnBorrar";
             this.btnBorrar.Size = new System.Drawing.Size(114, 44);
             this.btnBorrar.TabIndex = 15;
             this.btnBorrar.Text = "Borrar";
             this.btnBorrar.UseVisualStyleBackColor = true;
-            this.btnBorrar.Click += new System.EventHandler(this.btnBorrar_Click);
             // 
             // btnCalcular
             // 
             this.btnCalcular.Font = new System.Drawing.Font("Microsoft Tai Le", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCalcular.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnCalcular.Location = new System.Drawing.Point(122, 536);
+            this.btnCalcular.Location = new System.Drawing.Point(91, 551);
             this.btnCalcular.Margin = new System.Windows.Forms.Padding(4);
             this.btnCalcular.Name = "btnCalcular";
             this.btnCalcular.Size = new System.Drawing.Size(116, 44);
             this.btnCalcular.TabIndex = 14;
             this.btnCalcular.Text = "Calcular";
             this.btnCalcular.UseVisualStyleBackColor = true;
-            this.btnCalcular.Click += new System.EventHandler(this.btnCalcular_Click);
             // 
             // GP2x2
             // 
             this.GP2x2.Controls.Add(this.tbM2x2);
             this.GP2x2.Font = new System.Drawing.Font("Microsoft YaHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GP2x2.ForeColor = System.Drawing.SystemColors.ControlLight;
-            this.GP2x2.Location = new System.Drawing.Point(100, 172);
+            this.GP2x2.Location = new System.Drawing.Point(69, 187);
             this.GP2x2.Margin = new System.Windows.Forms.Padding(4);
             this.GP2x2.Name = "GP2x2";
             this.GP2x2.Padding = new System.Windows.Forms.Padding(4);
@@ -428,7 +425,7 @@
             this.tbM2x2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 62F));
             this.tbM2x2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 51.68539F));
             this.tbM2x2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 48.31461F));
-            this.tbM2x2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 121F));
+            this.tbM2x2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 123F));
             this.tbM2x2.Controls.Add(this.lblA12x2, 0, 1);
             this.tbM2x2.Controls.Add(this.lblx12x2, 1, 0);
             this.tbM2x2.Controls.Add(this.lblx22x2, 2, 0);
@@ -481,7 +478,7 @@
             // 
             this.lblx22x2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblx22x2.AutoSize = true;
-            this.lblx22x2.Location = new System.Drawing.Point(288, 12);
+            this.lblx22x2.Location = new System.Drawing.Point(286, 12);
             this.lblx22x2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblx22x2.Name = "lblx22x2";
             this.lblx22x2.Size = new System.Drawing.Size(32, 24);
@@ -492,7 +489,7 @@
             // 
             this.lblb2x2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblb2x2.AutoSize = true;
-            this.lblb2x2.Location = new System.Drawing.Point(431, 12);
+            this.lblb2x2.Location = new System.Drawing.Point(430, 12);
             this.lblb2x2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblb2x2.Name = "lblb2x2";
             this.lblb2x2.Size = new System.Drawing.Size(21, 24);
@@ -536,7 +533,7 @@
             // 
             this.txtA12.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA12.Font = new System.Drawing.Font("Microsoft YaHei", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA12.Location = new System.Drawing.Point(264, 77);
+            this.txtA12.Location = new System.Drawing.Point(262, 77);
             this.txtA12.Margin = new System.Windows.Forms.Padding(4);
             this.txtA12.Name = "txtA12";
             this.txtA12.Size = new System.Drawing.Size(80, 43);
@@ -547,7 +544,7 @@
             // 
             this.txtb1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtb1.Font = new System.Drawing.Font("Microsoft YaHei", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtb1.Location = new System.Drawing.Point(402, 77);
+            this.txtb1.Location = new System.Drawing.Point(401, 77);
             this.txtb1.Margin = new System.Windows.Forms.Padding(4);
             this.txtb1.Name = "txtb1";
             this.txtb1.Size = new System.Drawing.Size(80, 43);
@@ -558,7 +555,7 @@
             // 
             this.txtb2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtb2.Font = new System.Drawing.Font("Microsoft YaHei", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtb2.Location = new System.Drawing.Point(402, 178);
+            this.txtb2.Location = new System.Drawing.Point(401, 178);
             this.txtb2.Margin = new System.Windows.Forms.Padding(4);
             this.txtb2.Name = "txtb2";
             this.txtb2.Size = new System.Drawing.Size(80, 43);
@@ -580,7 +577,7 @@
             // 
             this.txtA22.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtA22.Font = new System.Drawing.Font("Microsoft YaHei", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtA22.Location = new System.Drawing.Point(264, 178);
+            this.txtA22.Location = new System.Drawing.Point(262, 178);
             this.txtA22.Margin = new System.Windows.Forms.Padding(4);
             this.txtA22.Name = "txtA22";
             this.txtA22.Size = new System.Drawing.Size(80, 43);
@@ -595,7 +592,7 @@
             this.lblTitulo.AutoSize = true;
             this.lblTitulo.Font = new System.Drawing.Font("Microsoft YaHei", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitulo.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.lblTitulo.Location = new System.Drawing.Point(142, 27);
+            this.lblTitulo.Location = new System.Drawing.Point(111, 42);
             this.lblTitulo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTitulo.Name = "lblTitulo";
             this.lblTitulo.Size = new System.Drawing.Size(583, 40);
@@ -606,46 +603,44 @@
             // 
             this.rd3x3.AutoSize = true;
             this.rd3x3.Font = new System.Drawing.Font("Microsoft YaHei", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rd3x3.Location = new System.Drawing.Point(455, 111);
+            this.rd3x3.Location = new System.Drawing.Point(424, 126);
             this.rd3x3.Margin = new System.Windows.Forms.Padding(4);
             this.rd3x3.Name = "rd3x3";
             this.rd3x3.Size = new System.Drawing.Size(140, 31);
             this.rd3x3.TabIndex = 11;
             this.rd3x3.Text = "Matriz 3x3";
             this.rd3x3.UseVisualStyleBackColor = true;
-            this.rd3x3.CheckedChanged += new System.EventHandler(this.rd3x3_CheckedChanged);
             // 
             // rd2x2
             // 
             this.rd2x2.AutoSize = true;
             this.rd2x2.Font = new System.Drawing.Font("Microsoft YaHei", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rd2x2.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.rd2x2.Location = new System.Drawing.Point(224, 111);
+            this.rd2x2.Location = new System.Drawing.Point(193, 126);
             this.rd2x2.Margin = new System.Windows.Forms.Padding(4);
             this.rd2x2.Name = "rd2x2";
             this.rd2x2.Size = new System.Drawing.Size(140, 31);
             this.rd2x2.TabIndex = 10;
             this.rd2x2.Text = "Matriz 2x2";
             this.rd2x2.UseVisualStyleBackColor = true;
-            this.rd2x2.CheckedChanged += new System.EventHandler(this.rd2x2_CheckedChanged);
             // 
-            // Menu
+            // btnMenu
             // 
-            this.Menu.Location = new System.Drawing.Point(784, 50);
-            this.Menu.Name = "Menu";
-            this.Menu.Size = new System.Drawing.Size(144, 51);
-            this.Menu.TabIndex = 19;
-            this.Menu.Text = "Menu";
-            this.Menu.UseVisualStyleBackColor = true;
-            this.Menu.Click += new System.EventHandler(this.Menu_Click);
+            this.btnMenu.Location = new System.Drawing.Point(766, 77);
+            this.btnMenu.Name = "btnMenu";
+            this.btnMenu.Size = new System.Drawing.Size(101, 80);
+            this.btnMenu.TabIndex = 19;
+            this.btnMenu.Text = "Menu";
+            this.btnMenu.UseVisualStyleBackColor = true;
+            this.btnMenu.Click += new System.EventHandler(this.btnMenu_Click);
             // 
-            // Cofactores
+            // Form3
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.ClientSize = new System.Drawing.Size(962, 608);
-            this.Controls.Add(this.Menu);
+            this.ClientSize = new System.Drawing.Size(901, 639);
+            this.Controls.Add(this.btnMenu);
             this.Controls.Add(this.txtResultados);
             this.Controls.Add(this.GB3x3);
             this.Controls.Add(this.btnCeros);
@@ -655,7 +650,7 @@
             this.Controls.Add(this.lblTitulo);
             this.Controls.Add(this.rd3x3);
             this.Controls.Add(this.rd2x2);
-            this.Name = "Cofactores";
+            this.Name = "Form3";
             this.Text = "Cofactores";
             this.GB3x3.ResumeLayout(false);
             this.tbM3x3.ResumeLayout(false);
@@ -713,6 +708,6 @@
         private System.Windows.Forms.Label lblTitulo;
         private System.Windows.Forms.RadioButton rd3x3;
         private System.Windows.Forms.RadioButton rd2x2;
-        private System.Windows.Forms.Button menu;
+        private System.Windows.Forms.Button btnMenu;
     }
 }

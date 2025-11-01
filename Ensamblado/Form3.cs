@@ -7,17 +7,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Windows.Forms.VisualStyles;
 
 namespace Ensamblado
 {
-    public partial class Cofactores : Form
+    public partial class Form3 : Form
     {
-        public Cofactores()
+        public Form3()
         {
             InitializeComponent();
-            ;
-
             GP2x2.Hide();
             GB3x3.Hide();
             rd2x2.Checked = false;
@@ -44,35 +41,14 @@ namespace Ensamblado
             txtb3.TextChanged += Validartxt;
 
         }
-        
 
-        private void rd3x3_CheckedChanged(object sender, EventArgs e)
+        private void btnMenu_Click(object sender, EventArgs e)
         {
-            if (rd3x3.Checked)
-            {
-                GB3x3.Show();
-                GP2x2.Hide();
-                txtResultados.Clear();
-            }
-        }
-
-        private void rd2x2_CheckedChanged(object sender, EventArgs e)
-        {
-            if (rd2x2.Checked)
-            {
-                GP2x2.Show();
-                GB3x3.Hide();
-                txtResultados.Clear();
-            }
-        }
-
-        private void Menu_Click(object sender, EventArgs e)
-        {
-            MenuMatrices ventana = new MenuMatrices();
-            ventana.Visible = true;
+            MenuMatrices menu = new MenuMatrices();
+            menu.Show();
             this.Close();
-        }
 
+        }
         private bool Esnumero(string valor)
         {
             if (valor == "-")
@@ -90,6 +66,98 @@ namespace Ensamblado
                 MessageBox.Show("Ingrese un valor valido", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+        private void rd2x2_CheckedChanged(object sender, EventArgs e)
+        {
+            if (rd2x2.Checked)
+            {
+                GP2x2.Show();
+                GB3x3.Hide();
+                txtResultados.Clear();
+            }
+        }
+        private void rd3x3_CheckedChanged(object sender, EventArgs e)
+        {
+            if (rd3x3.Checked)
+            {
+                GB3x3.Show();
+                GP2x2.Hide();
+                txtResultados.Clear();
+            }
+        }
+
+        private void btnBorrar_Click(object sender, EventArgs e)
+        {
+            Borrado = true;
+            if (rd2x2.Checked)
+            {
+                txtResultados.Clear();
+                txtA11.Clear();
+                txtA12.Clear();
+                txtA21.Clear();
+                txtA22.Clear();
+                txtb1.Clear();
+                txtb2.Clear();
+            }
+            else if (rd3x3.Checked)
+            {
+                txtResultados.Clear();
+                txtA11_3x3.Clear();
+                txtA12_3x3.Clear();
+                txtA13.Clear();
+                txtA21_3x3.Clear();
+                txtA22_3x3.Clear();
+                txtA23.Clear();
+                txtA31.Clear();
+                txtA32.Clear();
+                txtA33.Clear();
+                txtb1_3x3.Clear();
+                txtb2_3x3.Clear();
+                txtb3.Clear();
+            }
+            Borrado = false;
+        }
+
+        //Rellenar con ceros
+        private void btnCeros_Click(object sender, EventArgs e)
+        {
+            if (rd2x2.Checked)
+            {
+                LlenarCeros(txtA11, e);
+                LlenarCeros(txtA12, e);
+                LlenarCeros(txtA21, e);
+                LlenarCeros(txtA22, e);
+                LlenarCeros(txtb1, e);
+                LlenarCeros(txtb2, e);
+            }
+            else if (rd3x3.Checked)
+            {
+                LlenarCeros(txtA11_3x3, e);
+                LlenarCeros(txtA12_3x3, e);
+                LlenarCeros(txtA13, e);
+                LlenarCeros(txtA21_3x3, e);
+                LlenarCeros(txtA22_3x3, e);
+                LlenarCeros(txtA23, e);
+                LlenarCeros(txtA31, e);
+                LlenarCeros(txtA32, e);
+                LlenarCeros(txtA33, e);
+                LlenarCeros(txtb1_3x3, e);
+                LlenarCeros(txtb2_3x3, e);
+                LlenarCeros(txtb3, e);
+            }
+
+
+
+        }
+        private void LlenarCeros(object sender, EventArgs e)
+        {
+
+            TextBox txtbox = (TextBox)sender;
+            if (string.IsNullOrEmpty(txtbox.Text))
+            {
+                txtbox.Text = "0";
+            }
+        }
+        //Calcular Det 2x2 y 3x3
         private static double CalcularDet2x2(double[][] m)
         {
             return
@@ -127,6 +195,8 @@ namespace Ensamblado
             return det;
 
         }
+
+        //Calcular los resulatados de Xn
         private void Resultados2x2()
         {
             if (Det2x2() != 0)
@@ -153,7 +223,21 @@ namespace Ensamblado
                     }
                 }
 
-               
+                /*
+                 * Imprimir transpuesta
+                 * 
+                string arregloT = "";
+                for (int i = 0; i < 2; i++)
+                {
+                    for (int j = 0; j < 2; j++)
+                    {
+                        arregloT += arre2[i, j].ToString() + " ";
+                    }
+                    arregloT += Environment.NewLine;
+                }
+                MessageBox.Show(arregloT.Trim());
+                */
+
                 //Multiplicar transpuesta
                 for (int i = 0; i < 2; i++)
                 {
@@ -288,6 +372,7 @@ namespace Ensamblado
             }
 
         }
+        //Recibir parametros para el resultado de los DET
         private double Det2x2()
         {
             double[][] m = new double[2][];
@@ -339,6 +424,7 @@ namespace Ensamblado
             return det;
         }
 
+
         private void btnCalcular_Click(object sender, EventArgs e)
         {
             if (rd2x2.Checked != false || rd3x3.Checked != false)
@@ -386,74 +472,5 @@ namespace Ensamblado
             }
         }
 
-        private void btnBorrar_Click(object sender, EventArgs e)
-        {
-            Borrado = true;
-            if (rd2x2.Checked)
-            {
-                txtResultados.Clear();
-                txtA11.Clear();
-                txtA12.Clear();
-                txtA21.Clear();
-                txtA22.Clear();
-                txtb1.Clear();
-                txtb2.Clear();
-            }
-            else if (rd3x3.Checked)
-            {
-                txtResultados.Clear();
-                txtA11_3x3.Clear();
-                txtA12_3x3.Clear();
-                txtA13.Clear();
-                txtA21_3x3.Clear();
-                txtA22_3x3.Clear();
-                txtA23.Clear();
-                txtA31.Clear();
-                txtA32.Clear();
-                txtA33.Clear();
-                txtb1_3x3.Clear();
-                txtb2_3x3.Clear();
-                txtb3.Clear();
-            }
-            Borrado = false;
-        }
-
-        private void btnCeros_Click(object sender, EventArgs e)
-        {
-            if (rd2x2.Checked)
-            {
-                LlenarCeros(txtA11, e);
-                LlenarCeros(txtA12, e);
-                LlenarCeros(txtA21, e);
-                LlenarCeros(txtA22, e);
-                LlenarCeros(txtb1, e);
-                LlenarCeros(txtb2, e);
-            }
-            else if (rd3x3.Checked)
-            {
-                LlenarCeros(txtA11_3x3, e);
-                LlenarCeros(txtA12_3x3, e);
-                LlenarCeros(txtA13, e);
-                LlenarCeros(txtA21_3x3, e);
-                LlenarCeros(txtA22_3x3, e);
-                LlenarCeros(txtA23, e);
-                LlenarCeros(txtA31, e);
-                LlenarCeros(txtA32, e);
-                LlenarCeros(txtA33, e);
-                LlenarCeros(txtb1_3x3, e);
-                LlenarCeros(txtb2_3x3, e);
-                LlenarCeros(txtb3, e);
-            }
-
-        }
-        private void LlenarCeros(object sender, EventArgs e)
-        {
-
-            TextBox txtbox = (TextBox)sender;
-            if (string.IsNullOrEmpty(txtbox.Text))
-            {
-                txtbox.Text = "0";
-            }
-        }
     }
 }
