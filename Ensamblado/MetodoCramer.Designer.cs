@@ -49,6 +49,7 @@
             this.Controls.Add(this.btnMenu);
             this.Name = "MetodoCramer";
             this.Text = "MetodoCramer";
+            this.Load += new System.EventHandler(this.MetodoCramer_Load);
             this.ResumeLayout(false);
 
         }

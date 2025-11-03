@@ -113,5 +113,10 @@ namespace Ensamblado
             this.Close();
             ventana.Show();
         }
+
+        private void Bis2_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

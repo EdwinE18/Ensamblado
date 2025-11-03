@@ -70,5 +70,10 @@ namespace Ensamblado
            
             seleccion = "Grado 2";
         }
+
+        private void Bolzano_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -275,6 +275,7 @@
             this.Controls.Add(this.lblDatos);
             this.Name = "Bis2";
             this.Text = "Bis2";
+            this.Load += new System.EventHandler(this.Bis2_Load);
             ((System.ComponentModel.ISupportInitialize)(this.imgGrado41)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

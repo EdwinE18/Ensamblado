@@ -207,6 +207,7 @@
             this.Controls.Add(this.lbl1);
             this.Name = "Bolzano";
             this.Text = "Bolzano";
+            this.Load += new System.EventHandler(this.Bolzano_Load);
             ((System.ComponentModel.ISupportInitialize)(this.imgGrado2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.imgGrado3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.imgGrado4)).EndInit();

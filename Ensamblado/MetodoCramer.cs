@@ -23,5 +23,10 @@ namespace Ensamblado
             venta.Visible = true;
 
         }
+
+        private void MetodoCramer_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
